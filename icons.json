@@ -1,8 +1,8 @@
 {
     "name": "小迪的HD-Icons",
-    "description": "当前数量：1761，更新于：2026-11-29 10:06:00。不定期更新，有需求欢迎提交：github.com/xushier/HD-Icons",
-    "total_count": 1761,
-    "update_at": "2026-11-29 10:06:00",
+    "description": "当前数量：1762，更新于：2026-12-03 10:40:13。不定期更新，有需求欢迎提交：github.com/xushier/HD-Icons",
+    "total_count": 1762,
+    "update_at": "2026-12-03 10:40:13",
     "icons": [
         {
             "name": "115-drive-1",
@@ -859,6 +859,10 @@
         {
             "name": "certimate-1-2",
             "url": "https://raw.githubusercontent.com/xushier/HD-Icons/main/svg/certimate-1.svg"
+        },
+        {
+            "name": "chahuadangan-1",
+            "url": "https://raw.githubusercontent.com/keket0/HD-Icons/main/border-radius/chahuadangan-1.png"
         },
         {
             "name": "chandao-1",
